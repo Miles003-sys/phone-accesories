@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Details - Miles International</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <h1>MILES INTERNATIONAL</h1>
+        </div>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="product.html">Products</a>
+          <a href="reviews.html">Reviews</a>
+          <a href="cart.html">Cart <span class="cart-count">0</span></a>
+          <a href="login.html">Login</a>
+        </div>
+        <div class="hamburger">
+          <i class="fas fa-bars"></i>
+        </div>
+      </div>
+    </nav>
+
+    <div class="product-details-page" id="productDetails">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a> > <a href="product.html">Products</a> >
+          <span id="productCategory"></span>
+        </div>
+
+        <div class="product-details-container">
+          <div class="product-image-section">
+            <div class="main-image">
+              <img id="productMainImage" src="" alt="Product Image" />
+            </div>
+            <div class="thumbnail-images" id="thumbnailImages">
+              <!-- Thumbnails will be loaded here -->
+            </div>
+          </div>
+
+          <div class="product-info-section">
+            <h1 id="productName"></h1>
+            <div class="product-rating">
+              <div class="stars" id="productRating"></div>
+              <span class="reviews-count" id="reviewsCount"></span>
+            </div>
+            <div class="product-price" id="productPrice"></div>
+
+            <div class="product-availability" id="productAvailability"></div>
+
+            <div class="product-description">
+              <h3>Description</h3>
+              <p id="productDescription"></p>
+            </div>
+
+            <div class="product-specs">
+              <h3>Specifications</h3>
+              <ul id="productSpecs"></ul>
+            </div>
+
+            <div class="product-actions">
+              <div class="quantity-selector">
+                <button class="quantity-btn" onclick="updateQuantity(-1)">
+                  -
+                </button>
+                <input type="number" id="quantity" value="1" min="1" max="10" />
+                <button class="quantity-btn" onclick="updateQuantity(1)">
+                  +
+                </button>
+              </div>
+
+              <button class="btn btn-primary" onclick="addToCart()">
+                <i class="fas fa-shopping-cart"></i> Add to Cart
+              </button>
+
+              <button class="btn btn-secondary" onclick="buyNow()">
+                Buy Now
+              </button>
+            </div>
+
+            <div class="product-meta">
+              <p>
+                <strong>Category:</strong> <span id="productCategoryTag"></span>
+              </p>
+              <p><strong>SKU:</strong> <span id="productSKU"></span></p>
+              <p><strong>Tags:</strong> <span id="productTags"></span></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-tabs">
+          <div class="tab-headers">
+            <button class="tab-btn active" onclick="showTab('description')">
+              Description
+            </button>
+            <button class="tab-btn" onclick="showTab('specifications')">
+              Specifications
+            </button>
+            <button class="tab-btn" onclick="showTab('reviews')">
+              Reviews
+            </button>
+          </div>
+
+          <div class="tab-content active" id="descriptionTab">
+            <!-- Full description will be loaded here -->
+          </div>
+
+          <div class="tab-content" id="specificationsTab">
+            <!-- Full specifications will be loaded here -->
+          </div>
+
+          <div class="tab-content" id="reviewsTab">
+            <div class="reviews-summary">
+              <div class="average-rating">
+                <h2 id="avgRating"></h2>
+                <div class="stars" id="avgRatingStars"></div>
+                <p id="totalReviews"></p>
+              </div>
+
+              <div class="rating-bars">
+                <!-- Rating bars will be loaded here -->
+              </div>
+            </div>
+
+            <div class="reviews-list" id="productReviewsList">
+              <!-- Reviews will be loaded here -->
+            </div>
+
+            <div class="add-review">
+              <h3>Write a Review</h3>
+              <form id="reviewForm">
+                <div class="rating-select">
+                  <span>Your Rating:</span>
+                  <div class="stars-input">
+                    <i class="far fa-star" data-rating="1"></i>
+                    <i class="far fa-star" data-rating="2"></i>
+                    <i class="far fa-star" data-rating="3"></i>
+                    <i class="far fa-star" data-rating="4"></i>
+                    <i class="far fa-star" data-rating="5"></i>
+                  </div>
+                </div>
+                <textarea
+                  placeholder="Write your review..."
+                  required
+                ></textarea>
+                <button type="submit" class="btn btn-primary">
+                  Submit Review
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <div class="related-products">
+          <h2>Related Products</h2>
+          <div class="product-grid" id="relatedProducts">
+            <!-- Related products will be loaded here -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>Miles International</h3>
+            <p>
+              Your trusted partner for all phone accessories and parts since
+              2020.
+            </p>
+          </div>
+          <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="product.html">Products</a></li>
+              <li><a href="reviews.html">Reviews</a></li>
+              <li><a href="cart.html">Cart</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h3>Contact Us</h3>
+            <p><i class="fas fa-phone"></i> +254 700 000000</p>
+            <p><i class="fas fa-envelope"></i> info@milesinternational.co.ke</p>
+            <p><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 Miles International. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/product-info.js"></script>
+  </body>
+</html>

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Customer Reviews - Miles International</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <h1>MILES INTERNATIONAL</h1>
+        </div>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="product.html">Products</a>
+          <a href="reviews.html" class="active">Reviews</a>
+          <a href="cart.html">Cart <span class="cart-count">0</span></a>
+          <a href="login.html">Login</a>
+        </div>
+        <div class="hamburger">
+          <i class="fas fa-bars"></i>
+        </div>
+      </div>
+    </nav>
+
+    <div class="reviews-page">
+      <div class="container">
+        <h1 class="page-title">Customer Reviews</h1>
+
+        <div class="reviews-summary-large">
+          <div class="overall-rating">
+            <h2>Overall Rating</h2>
+            <div class="rating-number">4.5</div>
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+            </div>
+            <p>Based on 1,234 reviews</p>
+          </div>
+
+          <div class="rating-distribution">
+            <div class="rating-bar">
+              <span>5 stars</span>
+              <div class="bar">
+                <div class="fill" style="width: 75%"></div>
+              </div>
+              <span>75%</span>
+            </div>
+            <div class="rating-bar">
+              <span>4 stars</span>
+              <div class="bar">
+                <div class="fill" style="width: 15%"></div>
+              </div>
+              <span>15%</span>
+            </div>
+            <div class="rating-bar">
+              <span>3 stars</span>
+              <div class="bar">
+                <div class="fill" style="width: 5%"></div>
+              </div>
+              <span>5%</span>
+            </div>
+            <div class="rating-bar">
+              <span>2 stars</span>
+              <div class="bar">
+                <div class="fill" style="width: 3%"></div>
+              </div>
+              <span>3%</span>
+            </div>
+            <div class="rating-bar">
+              <span>1 star</span>
+              <div class="bar">
+                <div class="fill" style="width: 2%"></div>
+              </div>
+              <span>2%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews-filter">
+          <select id="reviewSort">
+            <option value="recent">Most Recent</option>
+            <option value="highest">Highest Rated</option>
+            <option value="lowest">Lowest Rated</option>
+          </select>
+        </div>
+
+        <div class="reviews-container" id="allReviews">
+          <!-- Reviews will be loaded here via JavaScript -->
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>Miles International</h3>
+            <p>
+              Your trusted partner for all phone accessories and parts since
+              2020.
+            </p>
+          </div>
+          <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="product.html">Products</a></li>
+              <li><a href="reviews.html">Reviews</a></li>
+              <li><a href="cart.html">Cart</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h3>Contact Us</h3>
+            <p><i class="fas fa-phone"></i> +254 700 000000</p>
+            <p><i class="fas fa-envelope"></i> info@milesinternational.co.ke</p>
+            <p><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 Miles International. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/reviews.js"></script>
+  </body>
+</html>
